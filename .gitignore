@@ -49,3 +49,4 @@ venv/
 
 dist/
 *.zip"dist.zip" 
+"dist.zip" 

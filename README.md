@@ -1,4 +1,4 @@
-# corn-web
+# 目标检测 Web 应用
 
 This template should help get you started developing with Vue 3 in Vite.
 

@@ -46,7 +46,6 @@ function onFileChange(event) {
 }
 
 // 用户点了"开始检测"就进这里
-
 async function startDetect() {
   if (!photoUrl.value || !fileobj.value) return
 console.log('按钮被点了，当前状态：',loading.value,'框的数量：',boxes.value.length);
@@ -92,7 +91,10 @@ const hasResult = computed(() => boxes.value.length > 0)
 
 <template>
   <div class="page">
-    <h1>病害检测系统</h1>
+    <h1>目标检测 Web 应用</h1>
+      <p class="subtitle">
+        当前使用 YOLOv8 通用预训练权重（COCO 80 类），用于打通「上传 → 推理 → 渲染」全链路
+      </p>
 
     <div class="main">
       <!-- ===== 左栏：图片 + 检测 ===== -->
@@ -272,5 +274,12 @@ h2 {
 }
 .list span {
   color: #888;
+}
+
+.subtitle {
+  font-size: 13px;
+  color: #888;
+  margin: -14px 0 18px;
+  line-height: 1.6;
 }
 </style>
